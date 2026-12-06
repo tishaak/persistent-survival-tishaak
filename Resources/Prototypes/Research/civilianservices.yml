@@ -313,7 +313,7 @@
     state: pod_0
   discipline: CivilianServices
   tier: 3
-  cost: 20000
+  cost: 125000
   recipeUnlocks:
     CloningPodMachineCircuitboard: 1
     MedicalScannerMachineCircuitboard: 1
